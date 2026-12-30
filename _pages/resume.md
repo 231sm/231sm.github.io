@@ -40,7 +40,7 @@ author_profile: true
   - Senior Area Chair for EMNLP 2025/2026
   - Senior Area Chair for NAACL 2027
   - Senior Area Chair for COLING 2027
-  - Senior Area Chair for AACL 2027
+  - Senior Area Chair for AACL 2026
   - Area Chair for NeurIPS 2025/2026(Reject Invitation)
   - Area Chair for ICLR 2027
   - Area Chair for ICML 2027
